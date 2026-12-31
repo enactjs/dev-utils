@@ -1,3 +1,7 @@
+# 7.1.1 (December 31, 2026)
+
+* Updated dependencies.
+
 # 7.1.0 (November 9, 2026)
 
 * `PrerenderPlugin`: Removed the `import-fresh` dependency and inlined its synchronous uncached-require behavior, since `import-fresh` 4 is ESM-only and asynchronous, which is incompatible with the synchronous prerender path.
